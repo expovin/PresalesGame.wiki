@@ -4,3 +4,6 @@ Market Endpoints
 #### [Run market competition](Next-Period)
 #### [Initialize Database](Initialize-Database)
 #### [Presales Evaluation](Presales-evaluation)
+#### [Get Average Satisfaction](Get-Average-Team-Satisfaction)
+#### [Get Average Team Trends](Get-Average-Team-Trends)
+#### [Get Average Teamwork level](Get-Average-Team-Work-level)
