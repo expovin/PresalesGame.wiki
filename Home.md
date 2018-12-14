@@ -15,3 +15,5 @@
 ##### [Get TOP status](Get-TOP-status)
 ##### [Enable TOP](Enable-TOP)
 ##### [Disable TOP](Disable-TOP)
+##### [Make a marketing campain](Make-a-Marketing-Campain)
+##### [Delete a marketing campain](Delete-Marketing-Campain)
