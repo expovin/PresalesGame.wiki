@@ -20,6 +20,6 @@ hours: 16
 `
 {
     "result": "OK",
-    "data": [{quarter: "2019 Q4", course: "Effective Visualization"}, { ... other courses }]
+    "message": "Presales Jim Carry has succesfully get the course on Big Dta"
 }
 `
