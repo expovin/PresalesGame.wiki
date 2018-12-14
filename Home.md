@@ -19,3 +19,4 @@
 ##### [Delete a marketing campain](Delete-Marketing-Campain)
 ##### [Improve Feature](Improve-Product-Feature)
 ##### [Get Features](Get-Product-Features)
+##### [Get Filters](Get-Filters)
