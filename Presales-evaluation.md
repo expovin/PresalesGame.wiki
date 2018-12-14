@@ -5,12 +5,13 @@
 `/market/evaluate`
 
 ## Description
-Make people unenployed evaluate their proposal and join a company, meanwhile employed people may leave the company.
+Make people unenployed evaluate their proposal and join a company, meanwhile employed people may leave the company. 
 
 ## Body
 -
 
 ## Return
+Data fields contain the list of companies and for each company the list of people joined the company. The resigned field list the presalesId who have resigned
 `
 {
     "result": "OK",
