@@ -8,3 +8,4 @@ Market Endpoints
 #### [Get Average Team Trends](Get-Average-Team-Trends)
 #### [Get Average Teamwork level](Get-Average-Team-Work-level)
 #### [Make an offer](Make-an-offer-to-person)
+#### [Delete an offer](Delete-offer)
