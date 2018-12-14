@@ -12,3 +12,6 @@
 ##### [Get BAM status](Get-BAM-status)
 ##### [Enable BAM](Enable-BAM)
 ##### [Disable BAM](Disable-BAM)
+##### [Get TOP status](Get-TOP-status)
+##### [Enable TOP](Enable-TOP)
+##### [Disable TOP](Disable-TOP)
