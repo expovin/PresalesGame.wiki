@@ -1,5 +1,5 @@
 ## Method
-`DELETE`
+`GET`
 
 ## Path
 `/market/course/:companyId/:presalesId`
