@@ -8,3 +8,7 @@
 ##### [Get company by Id](Get-a-Company-by-companyId)
 ##### [Send message](Send-a-new-message)
 ##### [Get message](Pop-a-message-from-message-queue)
+##### [Delete messages](Delete-messages)
+##### [Get BAM status](Get-BAM-status)
+##### [Enable BAM](Enable-BAM)
+##### [Disable BAM](Disable-BAM)
