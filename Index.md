@@ -1,2 +1,2 @@
 # Table of contents
-[Headers](#headers) 
+[General informations](#wiki) 
