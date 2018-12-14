@@ -23,3 +23,7 @@
 ##### [Get Filters Opportunities value](Get-Filter-on-the-opportunities-Value)
 ##### [Set Filters Opportunities value](Set-Filetr-on-the-opportunities-value)
 ##### [Toggle Filters Opportunities value](Toggle-opportunities-filter-value)
+
+##### [Get Filters Opportunities qualification](Get-Qualification-level-filters)
+##### [Set Filters Opportunities qualification](Set-qualification-level-filters)
+##### [Toggle Filters Opportunities qualification](Toggle-ON-OFF-the-qualification-level-filter)
