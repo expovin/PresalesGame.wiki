@@ -24,3 +24,17 @@ Which in case of success return
 }
 `
 
+## Message
+All operations which does not return data (PUT, POST, DELETE) return the message field instead for data field. Some additional fields may added:
+
+For instance, in order to create a new company
+
+` POST /companies`
+
+Which in case of success return
+
+`{
+    "result": "OK",
+    "message": "Added company MyCorp",
+    "id": "a1194c066ad9ff98e9dba4c0e188ffd6"
+}`
