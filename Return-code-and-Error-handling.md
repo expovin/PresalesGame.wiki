@@ -17,10 +17,10 @@ Which in case of success return
 
 `
 {
-    "result": "OK",
-    "data": {
-            ... some data here ...
-     }
+    "result": "OK",  
+    "data": {  
+            ... some data here ...  
+     }  
 }
 `
 
