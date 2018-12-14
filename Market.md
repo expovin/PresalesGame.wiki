@@ -9,3 +9,7 @@ Market Endpoints
 #### [Get Average Teamwork level](Get-Average-Team-Work-level)
 #### [Make an offer](Make-an-offer-to-person)
 #### [Delete an offer](Delete-offer)
+#### [List courses made](List-courses-made)
+#### [Attend course](Make-a-course)
+#### [Offer retention bonus](Offer-Retention-bonus)
+#### [List retention bonus](List-retention-bonus)
