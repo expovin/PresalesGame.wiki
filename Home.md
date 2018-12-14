@@ -1,2 +1,2 @@
 # Table of contents
-[General informations](../wiki) 
+[General informations](../API-Endpoint) 
