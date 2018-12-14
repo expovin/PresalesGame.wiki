@@ -20,3 +20,6 @@
 ##### [Improve Feature](Improve-Product-Feature)
 ##### [Get Features](Get-Product-Features)
 ##### [Get Filters](Get-Filters)
+##### [Get Filters Opportunities value](Get-Filter-on-the-opportunities-Value)
+##### [Set Filters Opportunities value](Set-Filetr-on-the-opportunities-value)
+##### [Toggle Filters Opportunities value](Toggle-opportunities-filter-value)
