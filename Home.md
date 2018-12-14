@@ -6,3 +6,5 @@
 ##### [List all companies](Get-the-list-of-companies)
 ##### [Delete all companies](Delete-Companies)
 ##### [Get company by Id](Get-a-Company-by-companyId)
+##### [Send message](Send-a-new-message)
+##### [Get message](Pop-a-message-from-message-queue)
