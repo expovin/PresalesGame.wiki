@@ -5,7 +5,7 @@
 `/market/evaluate`
 
 ## Description
-Make people unenployed evaluate their proposal and join a company, meanwhile employed people may leave the company. 
+Make people unenployed evaluate their proposal and join a company, meanwhile employed people may leave the company. At the end of this phase new opportunities replace the old ones. This phase send webSocket messages to all clients to interrupt the companis activity.
 
 ## Body
 -
