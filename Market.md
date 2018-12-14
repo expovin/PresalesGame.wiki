@@ -7,3 +7,4 @@ Market Endpoints
 #### [Get Average Satisfaction](Get-Average-Team-Satisfaction)
 #### [Get Average Team Trends](Get-Average-Team-Trends)
 #### [Get Average Teamwork level](Get-Average-Team-Work-level)
+#### [Make an offer](Make-an-offer-to-person)
