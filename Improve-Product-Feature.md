@@ -18,3 +18,11 @@ Improve a specific product feature. Company can invest money to improve a specif
     "message" : "Feature Pixel Perfect has been improved by 10%"
 }
 `
+
+or
+
+`{
+    "result": "WARNING",
+    "message" : "Sorry you have no enought money."
+}
+`
